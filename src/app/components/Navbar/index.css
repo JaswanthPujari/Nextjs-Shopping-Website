@@ -1,0 +1,36 @@
+.nav2{
+    display: flex;
+    justify-content: space-between;
+     padding: 10px; 
+     background: #eee;
+}
+.subnav{
+  text-decoration: none;
+  margin-top: 25px;
+}
+.s2{
+    display: flex;
+   gap:20px;
+}
+.im1{
+    height: 70px;
+    width: 190px;
+}
+.logout-button{
+  background-color: #0967d2;
+  color: white;
+  border: none;
+  padding:10px 20px;
+  height: 40px;
+  width:100px;
+  border-radius: 5px;
+  margin-top: 15px;
+  cursor: pointer;
+  &:hover{
+    background-color: #0b69ff;
+  }
+}
+.cartl{
+  color: #0967d2;
+  margin-left: 5px;
+}
